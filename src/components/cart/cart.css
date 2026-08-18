@@ -1,0 +1,15 @@
+.cart__amount {
+  color: var(--c-red);
+  font-size: var(--fs-24);
+}
+
+.cart__empty-div {
+  display: grid;
+  gap: 16px;
+  place-items: center;
+  padding-block: 16px;
+}
+.cart__empty-div p {
+  font-size: var(--fs-14);
+  font-weight: var(--fw-bold);
+}

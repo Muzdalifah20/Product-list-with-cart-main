@@ -1,4 +1,5 @@
 .cards {
+  padding-block-start: 32px;
   display: grid;
   gap: 32px;
 
@@ -16,7 +17,6 @@
   position: relative;
 }
 .card__picture {
-  /* display: block; */
 }
 
 .card__image {
@@ -53,24 +53,20 @@
   color: var(--c-red);
   font-weight: var(--fw-semibold);
 }
-.card__btn {
+
+.card__btn-div,
+.cart__act-btn {
   position: absolute;
   background-color: var(--c-white);
   bottom: 0;
   left: 50%;
-
   padding-block: 12px;
   padding-inline: 28px;
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  justify-content: center;
   border: 1px solid var(--c-rose-400);
   border-radius: 44px;
   translate: -50% 0;
-  cursor: pointer;
-  transition: color 200ms ease-in-out;
-
+  display: flex;
+  align-items: center;
   @media (min-width: 43.75rem) {
     translate: 0;
     left: calc((213px - 150px) / 2);
@@ -80,10 +76,42 @@
   }
 }
 
+button {
+  background: none;
+  border: none;
+}
+
+.card__btn-add {
+  width: 100%;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--c-white);
+  border: none;
+  cursor: pointer;
+  transition: color 200ms ease-in-out;
+}
+
 .card__btn:hover,
 .card__btn:focus,
 .card__btn:active {
   color: var(--c-red);
 }
-.card__btn-icon {
+
+.cart__act-btn {
+  color: var(--c-white);
+  width: 150px;
+  background-color: var(--c-red);
+  justify-content: space-between;
+  padding-inline: 12px;
+}
+
+.card__btn-decrease,
+.card__btn-increase {
+  border: 2px solid var(--c-white);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
