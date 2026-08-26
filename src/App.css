@@ -2,13 +2,14 @@
   width: 100%;
   place-self: start;
   background-color: var(--c-white);
-  padding: 12px;
+  padding: 24px;
   margin-top: 32px;
   border-radius: 12px;
   display: grid;
   gap: 24px;
 
   @media (min-width: 80rem) {
+    width: 384px;
     grid-column: 2;
     margin-top: 0;
   }

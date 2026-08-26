@@ -55,30 +55,39 @@
 }
 
 .card__btn-div,
-.cart__act-btn {
+.card__act-btn {
   position: absolute;
   background-color: var(--c-white);
   bottom: 0;
   left: 50%;
-  padding-block: 12px;
-  padding-inline: 28px;
   border: 1px solid var(--c-rose-400);
   border-radius: 44px;
   translate: -50% 0;
   display: flex;
   align-items: center;
-  @media (min-width: 43.75rem) {
-    translate: 0;
-    left: calc((213px - 150px) / 2);
-  }
-  @media (min-width: 80rem) {
-    left: calc((250px - 150px) / 2);
-  }
 }
 
-button {
-  background: none;
-  border: none;
+.card__btn {
+  width: 160px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.card__btn:hover,
+.card__btn:focus,
+.card__btn:active {
+  color: var(--c-red);
+}
+
+.card__act-btn {
+  color: var(--c-white);
+  width: 160px;
+  background-color: var(--c-red);
+  justify-content: space-between;
+  padding: 12px;
 }
 
 .card__btn-add {
@@ -89,20 +98,6 @@ button {
   border: none;
   cursor: pointer;
   transition: color 200ms ease-in-out;
-}
-
-.card__btn:hover,
-.card__btn:focus,
-.card__btn:active {
-  color: var(--c-red);
-}
-
-.cart__act-btn {
-  color: var(--c-white);
-  width: 150px;
-  background-color: var(--c-red);
-  justify-content: space-between;
-  padding-inline: 12px;
 }
 
 .card__btn-decrease,

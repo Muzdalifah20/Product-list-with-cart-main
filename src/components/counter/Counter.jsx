@@ -1,36 +1,43 @@
-import { useState } from "react";
 import cartDecreaseIcon from "../../assets/images/icon-decrement-quantity.svg";
 import cartIncreaseIcon from "../../assets/images/icon-increment-quantity.svg";
 
-const Counter = ({ onIncrement, onDecrement }) => {
-  const [counter, setCounter] = useState(0);
-
+const Counter = ({ id, onDecrease, onIncrease, quantities }) => {
   function handleDecrease() {
-    onDecrement(1);
-    setCounter((prev) => {
-      if (prev < 1) return;
-      return prev - 1;
-    });
+    onDecrease(id);
   }
 
   function handleIncrease() {
-    onIncrement(1);
-    setCounter((next) => next + 1);
+    onIncrease(id);
   }
 
   return (
-    <div className="cart__act-btn">
-      <button className="card__btn-decrease" onClick={handleDecrease}>
-        <img src={cartDecreaseIcon} alt="decrease item" width={10} height={2} />
+    <div className="card__act-btn">
+      <button
+        aria-label={`Decrease quantity for item ${id}`}
+        className="card__btn-decrease"
+        onClick={handleDecrease}
+      >
+        <img
+          src={cartDecreaseIcon}
+          alt=""
+          width={10}
+          height={2}
+          aria-hidden="true"
+        />
       </button>
-      <p>{counter}</p>
+      <p>{quantities[id]}</p>
 
-      <button className="card__btn-increase" onClick={handleIncrease}>
+      <button
+        className="card__btn-increase"
+        onClick={handleIncrease}
+        aria-label={`Increase quantity for item ${id}`}
+      >
         <img
           src={cartIncreaseIcon}
-          alt="increase item"
+          alt=""
           width={10}
           height={10}
+          aria-hidden="true"
         />
       </button>
     </div>

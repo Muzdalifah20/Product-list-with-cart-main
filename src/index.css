@@ -28,6 +28,7 @@
 
 :root {
   --c-red: hsl(14, 86%, 42%);
+  --c-red-700: hsl(14, 86%, 31%);
   --c-green: hsl(159, 69%, 38%);
   --c-rose-900: hsl(14, 65%, 9%);
   --c-rose-500: hsl(12, 20%, 44%);
@@ -124,4 +125,14 @@ h2 {
     gap: 32px;
     grid-template-columns: calc(800px / 16 * 1rem) 31%;
   }
+}
+
+li {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
 }
